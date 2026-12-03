@@ -57,7 +57,7 @@ public class AnalizadorLexico {
         if (tipo != null) {
             lista.add(new Token(tipo, texto, numeroLinea, columna));
         } else {
-            System.err.printf("Error léxico en línea %d, col %d: símbolo no reconocido \"%s\"%n",
+            System.err.printf("Error léxico en línea %d, col %d \"%s\"%n",
                     numeroLinea, columna, texto);
         }
     }
