@@ -1,0 +1,3 @@
+public enum TipoOperando {
+    REGISTRO, INMEDIATO, MEMORIA, ETIQUETA, CADENA, SECCION
+}
